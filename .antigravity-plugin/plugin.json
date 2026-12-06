@@ -1,0 +1,7 @@
+{
+  "name": "starbot",
+  "displayName": "StarBot（星穹小伴）",
+  "version": "0.12.0",
+  "logo": "assets/logo.svg",
+  "description": "使用 Codex App Server、Antigravity ACP 和兼容 API 的多角色协作侧栏。"
+}
