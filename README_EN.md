@@ -4,12 +4,14 @@
 
 > **Native Desktop + Mobile Multi-Agent AI Workbench** · `.NET 8 WPF` starry client (native main UI; voice RTC via WebView2) × Zero-Framework Python Stdlib Engine × High-Concurrency `deepseek-v4.1-flash` Subagent Pool × Complete 6-Pillar Agent OS
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-7c3aed.svg)](LICENSE)
+[![License: Source available](https://img.shields.io/badge/License-Source%20available-7c3aed.svg)](LICENSE)
 [![Windows](https://img.shields.io/badge/Windows-.NET%208%20WPF%20Native-3b82f6.svg)](windows_native/)
 [![Backend](https://img.shields.io/badge/Engine-Python%203.11+%20Stdlib-10b981.svg)](app.py)
 [![Android](https://img.shields.io/badge/Android-Native%20Java%20Views-f59e0b.svg)](android/)
 
-**StarBot** is an open-source, local-first multi-model AI Agent OS workbench.  
+> The [custom license](LICENSE) allows free use, modification, redistribution and commercial use. It excludes Anthropic, its direct and indirect subsidiaries and their current employees, even in a personal capacity. Do not act on their behalf or integrate this project into those companies’ products or services. Other users may work with Claude, Claude Code and APIs. Retain the full license and copyright notice. Earlier grants and separately licensed materials are unaffected.
+
+**StarBot** is a source-available, local-first multi-model AI Agent OS workbench.<br>
 Instead of shipping a heavy Electron shell, StarBot delivers a **`.NET 8 WPF` starry-canvas desktop client** and an **Android native Views client** (**main UI is native** on both; realtime voice RTC uses embedded **WebView2 / WebView**), powered by a lightweight Python standard-library engine featuring **high-concurrency subagent fan-out, external Stdio MCP servers, Skills SOPs, local SQLite FTS5 RAG, real Edge/Chrome CDP browser automation, pre-edit file Diff checkpoints with 1-click rollback, 3-tier permission & audit controls, background Cron/folder automations, and offline cloud relay continuity**.
 
 ---
@@ -204,5 +206,5 @@ python -B .\android\build.py `
 
 ## License & Disclaimer
 
-- Released under the **[MIT License](LICENSE)**. Contributions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
-- **Independence Notice**: StarBot is an independent open-source project and is not affiliated with, endorsed by, or officially connected to Google, Antigravity, OpenAI, DeepSeek, xAI, Alibaba Cloud, or any other third-party model provider.
+- The [project license](LICENSE) governs this version. Contributions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
+- **Independence Notice**: StarBot is an independent source-available project and is not affiliated with, endorsed by, or officially connected to Google, Antigravity, OpenAI, DeepSeek, xAI, Alibaba Cloud, or any other third-party model provider.
