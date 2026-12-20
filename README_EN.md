@@ -4,12 +4,14 @@
 
 > **Native Desktop + Mobile Multi-Agent AI Workbench** · `.NET 8 WPF` starry client (native main UI; voice RTC via WebView2) × Zero-Framework Python Stdlib Engine × High-Concurrency `deepseek-v4.1-flash` Subagent Pool × Complete 6-Pillar Agent OS
 
-[![License: Source available](https://img.shields.io/badge/License-Source%20available-7c3aed.svg)](LICENSE)
+[![License: MITNC-1.0 NAV](https://img.shields.io/badge/License-MITNC--1.0%20NAV-7c3aed.svg)](LICENSE)
 [![Windows](https://img.shields.io/badge/Windows-.NET%208%20WPF%20Native-3b82f6.svg)](windows_native/)
 [![Backend](https://img.shields.io/badge/Engine-Python%203.11+%20Stdlib-10b981.svg)](app.py)
 [![Android](https://img.shields.io/badge/Android-Native%20Java%20Views-f59e0b.svg)](android/)
 
-> The [custom license](LICENSE) allows free use, modification, redistribution and commercial use. It excludes Anthropic, its direct and indirect subsidiaries and their current employees, even in a personal capacity. Do not act on their behalf or integrate this project into those companies’ products or services. Other users may work with Claude, Claude Code and APIs. Retain the full license and copyright notice. Earlier grants and separately licensed materials are unaffected.
+> This project’s own code is available under the [MITNC-1.0 NAV variant](LICENSE). Eligible users may use, modify, redistribute and commercialize it free of charge. The exclusions cover Anthropic, its affiliates as defined in the license, its direct and indirect subsidiaries, and current employees of Anthropic and those subsidiaries even in a personal capacity.
+>
+> Do not act for or sublicense to excluded parties or integrate the work into products or services of Anthropic or its subsidiaries. Independent users may use Claude, Claude Code or APIs for their own non-Anthropic purposes. Retain the full license and copyright notice. Section 2 applies to derivatives. Earlier grants and separate licenses are unaffected.
 
 **StarBot** is a source-available, local-first multi-model AI Agent OS workbench.<br>
 Instead of shipping a heavy Electron shell, StarBot delivers a **`.NET 8 WPF` starry-canvas desktop client** and an **Android native Views client** (**main UI is native** on both; realtime voice RTC uses embedded **WebView2 / WebView**), powered by a lightweight Python standard-library engine featuring **high-concurrency subagent fan-out, external Stdio MCP servers, Skills SOPs, local SQLite FTS5 RAG, real Edge/Chrome CDP browser automation, pre-edit file Diff checkpoints with 1-click rollback, 3-tier permission & audit controls, background Cron/folder automations, and offline cloud relay continuity**.

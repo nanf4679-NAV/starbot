@@ -4,12 +4,14 @@
 
 > **原生桌面 + 移动端多角色 AI Agent 工作台** · `.NET 8 WPF` 星空客户端（主 UI 原生；语音 RTC 用 WebView2）× 零框架 Python 引擎 × 强模型并发 `deepseek-v4.1-flash` 子代理池 × 完整 6 大 Agent OS 核心引擎
 
-[![License: Source available](https://img.shields.io/badge/License-Source%20available-7c3aed.svg)](LICENSE)
+[![License: MITNC-1.0 NAV](https://img.shields.io/badge/License-MITNC--1.0%20NAV-7c3aed.svg)](LICENSE)
 [![Windows](https://img.shields.io/badge/Windows-.NET%208%20WPF%20Native-3b82f6.svg)](windows_native/)
 [![Backend](https://img.shields.io/badge/Engine-Python%203.11+%20Stdlib-10b981.svg)](app.py)
 [![Android](https://img.shields.io/badge/Android-Native%20Java%20Views-f59e0b.svg)](android/)
 
-> 本项目自有代码采用[自定义许可](LICENSE)，允许免费使用、修改、分发和商用。Anthropic、其直接或间接控制的子公司及这些公司的在职员工（含个人身份）不获授权。任何人不得代表上述主体使用本项目，也不得把本项目集成到上述公司的产品或服务中。其他用户可以使用 Claude、Claude Code 和 API 等工具。再分发须保留完整许可及版权声明。既有授权和单独许可的材料不受影响。
+> 本项目自有代码采用 [MITNC-1.0 NAV 修订版](LICENSE)，允许符合条件的用户免费使用、修改、分发和商用。Anthropic、许可定义的关联方、其直接或间接子公司，以及 Anthropic 和这些子公司的在职员工（含个人身份）均不获授权。
+>
+> 不得代被排除方使用、向其转授，或将代码集成到 Anthropic 及其子公司的产品或服务中。独立用户可为自身目的使用 Claude、Claude Code 或 API。再分发须保留版权声明及完整许可，衍生作品须遵守第 2 条。既有授权及单独许可的材料不受影响。
 
 **StarBot（星穹小伴）** 是一款源码公开、本地优先（Local-First）的多模型 AI Agent 操作系统级工作台。<br>
 它摒弃臃肿的 Electron 壳，采用 **`.NET 8 WPF` 自绘星空粒子桌面端** 与 **Android 原生 View 客户端**（**主 UI 均为原生实现**；实时语音 RTC 分别使用嵌入式 **WebView2 / WebView**），并在后端以极简 Python 标准库完整实现了 **高并发子代理池、外部 Stdio MCP 挂载、Skills SOP 技能系统、本地 SQLite FTS5 知识库 RAG、真实浏览器 CDP 操控、文件写前快照 Diff 与一键回滚、分级权限白名单审计、后台定时/文件夹值守自动化、以及电脑关机云端离线接力**。
@@ -216,5 +218,5 @@ python -B .\android\build.py `
 
 ## 许可与独立声明
 
-- 本版本采用[自定义许可](LICENSE)，请在许可范围内使用、二次开发和贡献（请参阅 [CONTRIBUTING.md](CONTRIBUTING.md)）。
+- 本版本采用[MITNC-1.0 NAV 修订版](LICENSE)，请在许可范围内使用、二次开发和贡献（请参阅 [CONTRIBUTING.md](CONTRIBUTING.md)）。
 - **独立项目声明**：本项目为独立的源码公开客户端与编排工具，与 Google、Antigravity、OpenAI、DeepSeek、xAI、阿里云百炼或任何第三方模型厂商均无官方隶属或背书关系。各第三方服务与 CLI 工具的使用均受其各自服务条款约束。
